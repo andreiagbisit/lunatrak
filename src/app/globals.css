@@ -4,11 +4,15 @@
   color-scheme: light dark;
 }
 
+body {
+  @apply selection:bg-teal-700 selection:text-white;
+}
+
 @keyframes progress {
-    0% { transform: translateX(-100%); }
-    100% { transform: translateX(100%); }
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
 }
             
 .animate-progress {
-    animation: progress 2s ease-in-out infinite;
+  animation: progress 2s ease-in-out infinite;
 }
