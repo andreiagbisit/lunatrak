@@ -179,7 +179,7 @@ export default function SleepChart({sleepRecords}: SleepChartProps) {
             <div className='bg-zinc-800 rounded-2xl p-6 border border-zinc-700'>
                 <h3 className='text-xl font-semibold mb-4 flex items-center gap-2'>
                     <BarChart3 size={20} className='text-teal-500' />
-                    Sleep Duration Trend
+                    Sleep Duration Trends
                 </h3>
 
                 <div className='h-20 flex items-center justify-center text-neutral-500'>
@@ -193,7 +193,7 @@ export default function SleepChart({sleepRecords}: SleepChartProps) {
         <div className='bg-zinc-800 rounded-2xl p-6 border border-zinc-700'>
             <h3 className='text-xl font-semibold mb-4 flex items-center gap-2'>
                 <BarChart3 size={20} className='text-teal-500' />
-                Sleep Duration Trend
+                Sleep Duration Trends
             </h3>
         
             <div className='h-64'>
