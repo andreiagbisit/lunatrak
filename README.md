@@ -23,7 +23,7 @@
   
   <li>
     <b>Sleep record management</b><br>
-    Users can add and delete sleep records that include durations with their corresponding quality (<b>Excellent</b>, <b>Good</b>, <b>Average</b>, <b>Poor</b>, and <b>Terrible</b>).
+    Users can add and delete sleep records that include durations with corresponding qualities (<b>Excellent</b>, <b>Good</b>, <b>Average</b>, <b>Poor</b>, and <b>Terrible</b>).
   </li><br>
   
   <li><b>User dashboard</b><br>
